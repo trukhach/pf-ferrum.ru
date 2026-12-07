@@ -21,7 +21,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/hero.webp">
   <link rel="stylesheet" href="css/style.css">
 
   <script type="application/ld+json">
@@ -54,7 +53,7 @@
 <a class="sr-only" href="#main">Перейти к содержимому</a>
 
 <!-- ============ HEADER ============ -->
-<header class="header" id="header">
+<header class="header header--light" id="header">
   <div class="container header__inner">
     <a class="header__logo" href="#top" aria-label="Феррум — на главную">
       <img src="assets/logo-full.svg" alt="Феррум" width="196" height="34">
@@ -91,31 +90,24 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <div class="hero__bg"><img src="assets/hero.webp" alt="" width="1920" height="1215" fetchpriority="high"></div>
-  <div class="container">
-    <div class="hero__grid">
+  <div class="hero__stage">
+    <div class="container hero__inner">
       <div class="hero__content">
         <span class="eyebrow">Завод-производитель с 1999 года</span>
-        <h1>Детали подвески и&nbsp;рулевого управления <span>от&nbsp;производителя</span></h1>
-        <p class="hero__lead">Производим детали и узлы для автомобилей российского автопрома и зарубежных марок. Поставляем оптом автозаводам и дилерам, доставляем по всей России.</p>
+        <h1>Детали подвески и рулевого управления <span>от производителя</span></h1>
+        <p class="hero__lead">Производим детали для российских и зарубежных автомобилей. Поставляем оптом автозаводам и дилерам по всей России.</p>
         <div class="hero__actions">
-          <a class="btn btn--accent" href="https://disk.yandex.ru/i/VSpYUIPegWgvaw" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать каталог 2026</a>
-          <a class="btn btn--ghost" href="https://max.ru/u/f9LHodD0cOIPjQpDLJcG_gZLdwAc3dzEbi4NWwQcr8_NQFJjHxBjDzo1TbI" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Связаться с отделом продаж</a>
+          <a class="btn btn--accent" href="#products">К продукции <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="https://max.ru/u/f9LHodD0cOIPjQpDLJcG_gZLdwAc3dzEbi4NWwQcr8_NQFJjHxBjDzo1TbI" target="_blank" rel="noopener">Связаться с отделом продаж</a>
         </div>
       </div>
-
-      <aside class="hero-card" aria-label="Популярная продукция">
-        <div class="hero-card__tabs" role="tablist">
-          <button class="hero-card__tab" role="tab" aria-selected="true" data-img="assets/products/opory.webp" data-title="Шаровые опоры">Опоры</button>
-          <button class="hero-card__tab" role="tab" aria-selected="false" data-img="assets/products/nakonechniki.webp" data-title="Рулевые наконечники">Наконечники</button>
-          <button class="hero-card__tab" role="tab" aria-selected="false" data-img="assets/products/palcy.webp" data-title="Пальцы шаровые и рулевые">Пальцы</button>
-        </div>
-        <div class="hero-card__img"><img id="heroCardImg" src="assets/products/opory.webp" alt="Шаровые опоры" width="1200" height="800"></div>
-        <div class="hero-card__title" id="heroCardTitle">Шаровые опоры</div>
-        <a class="link-arrow" href="#products">Весь каталог <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </aside>
+      <div class="hero__visual">
+        <img src="assets/hero-stabilizer.webp" alt="Стойка стабилизатора производства «Феррум»" width="1291" height="916" fetchpriority="high">
+      </div>
     </div>
+  </div>
 
+  <div class="container hero__details">
     <nav class="hero__chips" aria-label="Разделы продукции">
       <a class="chip" href="#products">Детали подвески</a>
       <a class="chip" href="#products">Рулевое управление</a>
