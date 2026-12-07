@@ -21,19 +21,6 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
   window.matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
 
-  /* Карточка в первом экране */
-  const cardImg = $('#heroCardImg'), cardTitle = $('#heroCardTitle');
-  $$('.hero-card__tab').forEach(tab => tab.addEventListener('click', () => {
-    $$('.hero-card__tab').forEach(t => t.setAttribute('aria-selected', String(t === tab)));
-    cardImg.style.opacity = 0;
-    setTimeout(() => {
-      cardImg.src = tab.dataset.img;
-      cardImg.alt = tab.dataset.title;
-      cardTitle.textContent = tab.dataset.title;
-      cardImg.onload = () => { cardImg.style.opacity = 1; };
-    }, 180);
-  }));
-
   /* Этапы производства: вкладки с клавиатурой */
   const tabs = $$('.cycle__step');
   const select = (tab, focus) => {
